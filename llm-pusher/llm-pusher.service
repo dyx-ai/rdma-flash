@@ -1,0 +1,11 @@
+[Unit]
+Description=llm-pusher
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/llm-pusher -p 6380 -P 2
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

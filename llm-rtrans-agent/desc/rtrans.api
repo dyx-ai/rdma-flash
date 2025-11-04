@@ -1,0 +1,14 @@
+syntax = "v1"
+
+import "info.api"
+
+type (
+    RtransReq {
+        RequestId string `header:"requestId"`
+        Name string `form:"name"`
+    }
+    RtransResp {
+        RequestId string `json:"requestId"`
+        Msg string `json:"msg"`
+    }
+)

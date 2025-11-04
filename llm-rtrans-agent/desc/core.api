@@ -1,0 +1,15 @@
+syntax = "v1"
+
+import "info.api"
+
+type (
+    CoreModelPullReq {
+        RequestId string   `header:"requestId"`
+        Name string `form:"name"`
+    }
+    CoreModelPullResp {
+        RequestId string    `header:"requestId"`
+        Msg string          `json:"msg"`
+        Info CachedLLMInfo  `json:"info"`
+    }
+)

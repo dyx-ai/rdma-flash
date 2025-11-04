@@ -1,0 +1,32 @@
+syntax = "v1"
+
+type (
+    CachedLLMInfo {
+        Name string   `json:"name"`
+        Size string   `json:"size"`
+        Tree []string `json:"tree"`
+    }
+)
+
+type (
+    GetLLMInfoByNameReq {
+        RequestId string   `header:"requestId"`
+        Name string `form:"name"`
+    }
+
+    GetLLMInfoByNameResp {
+        RequestId string    `header:"requestId"`
+        Msg string          `json:"msg"`
+        Info CachedLLMInfo  `json:"info"`
+    }
+
+    GetLLMInfoAllReq {
+        RequestId string   `header:"requestId"`
+    }
+
+    GetLLMInfoAllResp {
+        RequestId string    `header:"requestId"`
+        Msg string          `json:"msg"`
+        Info []CachedLLMInfo   `json:"info"`
+    }
+)

@@ -1,0 +1,14 @@
+Name: fooagent
+Host: 0.0.0.0
+Port: 8888
+
+IBDev: mlx5_2
+IPInfo:
+  Client: 10.208.63.11
+  Server: 10.208.63.211
+DataDir:
+  Client: /data
+  Server: /trans
+Cache:
+  Host: 10.208.63.11:6379
+  Type: node

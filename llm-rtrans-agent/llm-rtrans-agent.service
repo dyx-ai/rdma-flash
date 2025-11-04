@@ -1,0 +1,11 @@
+[Unit]
+Description=llm-rtrans-agent
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/src/llm-rtrans-agent -f /usr/local/src/fooagent.yaml
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

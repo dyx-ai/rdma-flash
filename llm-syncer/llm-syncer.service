@@ -1,0 +1,11 @@
+[Unit]
+Description=llm-syncer
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/llm-syncer -f /etc/llm.yaml
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

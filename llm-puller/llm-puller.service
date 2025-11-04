@@ -1,0 +1,11 @@
+[Unit]
+Description=llm-puller
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/llm-puller -p 6380 -P 1
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

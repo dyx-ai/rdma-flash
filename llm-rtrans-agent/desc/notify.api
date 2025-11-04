@@ -1,0 +1,12 @@
+syntax = "v1"
+
+type (
+    TransCoreReq {
+        TransId int64 `json:"transid,optional"`
+        Status int64 `json:"status,optional"`
+        ModelName string `json:"modelname,optional"`
+        Path string `json:"path,optional"`
+        Dest string `json:"dest,optional"`
+    }
+    TransCoreResp {}
+)

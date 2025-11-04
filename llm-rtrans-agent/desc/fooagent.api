@@ -1,0 +1,68 @@
+syntax = "v1"
+
+import (
+	"info.api"
+	"rtrans.api"
+	"notify.api"
+	"core.api"
+)
+
+@server (
+	prefix: /api/v1/info
+	group:  llmInfo
+//    tags: "查询本地模型"
+)
+service fooagent {
+	@doc (
+		summary: "查看本地指定名称的模型详情"
+	)
+	@handler getLLMInfoByName
+	get /model (GetLLMInfoByNameReq) returns (GetLLMInfoByNameResp)
+
+	@doc (
+		summary: "查看本地所有模型详情"
+	)
+	@handler getLLMInfoAll
+	get /all (GetLLMInfoAllReq) returns (GetLLMInfoAllResp)
+}
+
+@server (
+	prefix:  /api/v1/rtrans
+	timeout: 600s
+	group:   rtrans
+//    tags: "rtrans同步模型"
+)
+service fooagent {
+	@doc (
+		summary: "与server同步"
+	)
+	@handler rtransLLMByName
+	get /model (RtransReq) returns (RtransResp)
+}
+
+@server (
+	prefix: /api/v1/transcore
+	group:  transcore
+//    tags: "trans-core回调"
+)
+service fooagent {
+	@doc (
+		summary: "trans-core通知回调"
+	)
+	@handler transcoreNotify
+	post /notify (TransCoreReq) returns (TransCoreResp)
+}
+
+@server (
+	prefix: /api/v1/core
+	group:  core
+//    tags: "核心业务逻辑"
+)
+service fooagent {
+	@doc (
+		summary: "客户侧拉取模型"
+	)
+	@handler coreModelPull
+	get /model (CoreModelPullReq) returns (CoreModelPullResp)
+}
+

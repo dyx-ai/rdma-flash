@@ -1,0 +1,11 @@
+[Unit]
+Description=llm-prober
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/llm-prober
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
