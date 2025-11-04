@@ -1,10 +1,10 @@
 package main
 
 import (
-	"LLMDownloader/pkg/consts"
-	"LLMDownloader/pkg/orm"
-	"LLMDownloader/pkg/types"
-	"LLMDownloader/pkg/utils"
+	"rdma-flash/pkg/consts"
+	"rdma-flash/pkg/orm"
+	"rdma-flash/pkg/types"
+	"rdma-flash/pkg/utils"
 	"context"
 	"errors"
 	"flag"

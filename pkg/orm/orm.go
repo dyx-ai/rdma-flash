@@ -1,8 +1,8 @@
 package orm
 
 import (
-	"LLMDownloader/pkg/consts"
-	"LLMDownloader/pkg/types"
+	"rdma-flash/pkg/consts"
+	"rdma-flash/pkg/types"
 	"context"
 	"gorm.io/driver/mysql"
 	"gorm.io/gorm"

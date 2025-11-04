@@ -1,9 +1,9 @@
 package main
 
 import (
-	"LLMDownloader/pkg/consts"
-	"LLMDownloader/pkg/orm"
-	"LLMDownloader/pkg/types"
+	"rdma-flash/pkg/consts"
+	"rdma-flash/pkg/orm"
+	"rdma-flash/pkg/types"
 	"encoding/json"
 	"flag"
 	"log"

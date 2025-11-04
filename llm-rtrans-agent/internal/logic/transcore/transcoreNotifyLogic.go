@@ -1,8 +1,8 @@
 package transcore
 
 import (
-	"LLMDownloader/llm-rtrans-agent/internal/svc"
-	"LLMDownloader/llm-rtrans-agent/internal/types"
+	"rdma-flash/llm-rtrans-agent/internal/svc"
+	"rdma-flash/llm-rtrans-agent/internal/types"
 	"context"
 	"fmt"
 	"github.com/zeromicro/go-zero/core/logx"

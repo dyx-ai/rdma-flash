@@ -1,7 +1,7 @@
 package ctrl
 
 import (
-	"LLMDownloader/llm-rtrans-agent/internal/types"
+	"rdma-flash/llm-rtrans-agent/internal/types"
 	"context"
 	"encoding/json"
 	"errors"

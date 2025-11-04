@@ -1,7 +1,7 @@
 package svc
 
 import (
-	"LLMDownloader/llm-rtrans-agent/internal/config"
+	"rdma-flash/llm-rtrans-agent/internal/config"
 	"github.com/zeromicro/go-zero/core/stores/redis"
 )
 

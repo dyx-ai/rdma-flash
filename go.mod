@@ -1,4 +1,4 @@
-module LLMDownloader
+module rdma-flash
 
 go 1.23.0
 

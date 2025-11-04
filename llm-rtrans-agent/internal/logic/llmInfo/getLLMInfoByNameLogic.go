@@ -1,10 +1,10 @@
 package llmInfo
 
 import (
-	"LLMDownloader/llm-rtrans-agent/common"
-	"LLMDownloader/llm-rtrans-agent/internal/logic/ctrl"
-	"LLMDownloader/llm-rtrans-agent/internal/svc"
-	"LLMDownloader/llm-rtrans-agent/internal/types"
+	"rdma-flash/llm-rtrans-agent/common"
+	"rdma-flash/llm-rtrans-agent/internal/logic/ctrl"
+	"rdma-flash/llm-rtrans-agent/internal/svc"
+	"rdma-flash/llm-rtrans-agent/internal/types"
 	"context"
 	"github.com/zeromicro/go-zero/core/logx"
 )

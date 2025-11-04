@@ -1,7 +1,7 @@
 package main
 
 import (
-	"LLMDownloader/aq"
+	"rdma-flash/aq"
 	"flag"
 	"fmt"
 	"github.com/hibiken/asynq"

@@ -1,7 +1,7 @@
 package rtrans
 
 import (
-	"LLMDownloader/llm-rtrans-agent/internal/logic/ctrl"
+	"rdma-flash/llm-rtrans-agent/internal/logic/ctrl"
 	"context"
 	"encoding/json"
 	"fmt"
@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"LLMDownloader/llm-rtrans-agent/internal/svc"
-	"LLMDownloader/llm-rtrans-agent/internal/types"
+	"rdma-flash/llm-rtrans-agent/internal/svc"
+	"rdma-flash/llm-rtrans-agent/internal/types"
 
 	"github.com/zeromicro/go-zero/core/logx"
 )

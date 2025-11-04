@@ -1,10 +1,10 @@
 package main
 
 import (
-	"LLMDownloader/llm-rtrans-agent/common"
-	"LLMDownloader/llm-rtrans-agent/internal/config"
-	"LLMDownloader/llm-rtrans-agent/internal/handler"
-	"LLMDownloader/llm-rtrans-agent/internal/svc"
+	"rdma-flash/llm-rtrans-agent/common"
+	"rdma-flash/llm-rtrans-agent/internal/config"
+	"rdma-flash/llm-rtrans-agent/internal/handler"
+	"rdma-flash/llm-rtrans-agent/internal/svc"
 	"flag"
 	"fmt"
 	"github.com/zeromicro/go-zero/core/logx"

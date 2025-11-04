@@ -1,7 +1,7 @@
 package utils
 
 import (
-	"LLMDownloader/pkg/consts"
+	"rdma-flash/pkg/consts"
 	"bufio"
 	"context"
 	"errors"

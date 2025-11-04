@@ -4,9 +4,9 @@ import (
 	"github.com/go-playground/validator/v10"
 	"net/http"
 
-	"LLMDownloader/llm-rtrans-agent/internal/logic/rtrans"
-	"LLMDownloader/llm-rtrans-agent/internal/svc"
-	"LLMDownloader/llm-rtrans-agent/internal/types"
+	"rdma-flash/llm-rtrans-agent/internal/logic/rtrans"
+	"rdma-flash/llm-rtrans-agent/internal/svc"
+	"rdma-flash/llm-rtrans-agent/internal/types"
 	"github.com/zeromicro/go-zero/rest/httpx"
 )
 

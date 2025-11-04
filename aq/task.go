@@ -1,9 +1,9 @@
 package aq
 
 import (
-	"LLMDownloader/pkg/consts"
-	"LLMDownloader/pkg/orm"
-	"LLMDownloader/pkg/utils"
+	"rdma-flash/pkg/consts"
+	"rdma-flash/pkg/orm"
+	"rdma-flash/pkg/utils"
 	"context"
 	"encoding/json"
 	"fmt"

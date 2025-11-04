@@ -7,11 +7,11 @@ import (
 	"net/http"
 	"time"
 
-	core "LLMDownloader/llm-rtrans-agent/internal/handler/core"
-	llmInfo "LLMDownloader/llm-rtrans-agent/internal/handler/llmInfo"
-	rtrans "LLMDownloader/llm-rtrans-agent/internal/handler/rtrans"
-	transcore "LLMDownloader/llm-rtrans-agent/internal/handler/transcore"
-	"LLMDownloader/llm-rtrans-agent/internal/svc"
+	core "rdma-flash/llm-rtrans-agent/internal/handler/core"
+	llmInfo "rdma-flash/llm-rtrans-agent/internal/handler/llmInfo"
+	rtrans "rdma-flash/llm-rtrans-agent/internal/handler/rtrans"
+	transcore "rdma-flash/llm-rtrans-agent/internal/handler/transcore"
+	"rdma-flash/llm-rtrans-agent/internal/svc"
 
 	"github.com/zeromicro/go-zero/rest"
 )
