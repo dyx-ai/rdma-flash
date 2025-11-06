@@ -1,6 +1,7 @@
 # rdma-flash - 大模型下载与传输系统
 
 rdma-flash 是一个用于大语言模型(LLM)的自动化下载、传输和同步系统。该系统支持从HuggingFace等平台自动下载热门模型，并通过RDMA技术进行高速传输。
+底层传输环境构建依赖：https://github.com/dyx-ai/foundation.git
 
 ## 项目概述
 
