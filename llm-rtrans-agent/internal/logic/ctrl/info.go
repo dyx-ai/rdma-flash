@@ -1,17 +1,18 @@
 package ctrl
 
 import (
-	"rdma-flash/llm-rtrans-agent/internal/types"
 	"context"
 	"encoding/json"
 	"errors"
 	"fmt"
-	"github.com/zeromicro/go-zero/core/logx"
-	"github.com/zeromicro/go-zero/core/stores/redis"
 	"math"
 	"os"
 	"path/filepath"
+	"rdma-flash/llm-rtrans-agent/internal/types"
 	"strings"
+
+	"github.com/zeromicro/go-zero/core/logx"
+	"github.com/zeromicro/go-zero/core/stores/redis"
 )
 
 type LLMInfoMgr struct {
@@ -120,7 +121,8 @@ func QueryCacheInfo(rdsClient *redis.Redis, ctx context.Context, reqHost string,
 	dirList, fileList, err := infoMgr.GetTree(subLlmName)
 	if err != nil {
 		logger.WithFields(logx.Field("req-llmname", reqName)).Error(err)
-		return nil, errors.New("模型不存在或获取模型树出现异常")
+		//return nil, errors.New("模型不存在或获取模型树出现异常")
+		return &cacheInfo, nil
 	}
 
 	size, err := infoMgr.GetSize(fileList)

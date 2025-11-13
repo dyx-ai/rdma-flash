@@ -1,12 +1,13 @@
 package core
 
 import (
-	"rdma-flash/llm-rtrans-agent/internal/logic/ctrl"
 	"context"
 	"encoding/json"
 	"fmt"
-	"resty.dev/v3"
+	"rdma-flash/llm-rtrans-agent/internal/logic/ctrl"
 	"strings"
+
+	"resty.dev/v3"
 
 	"rdma-flash/llm-rtrans-agent/internal/svc"
 	"rdma-flash/llm-rtrans-agent/internal/types"
@@ -42,7 +43,7 @@ func (l *CoreModelPullLogic) CoreModelPull(req *types.CoreModelPullReq) (resp *t
 	}
 
 	// 检查模型是否存在，不存在则同步
-	if queryResp.Info.Name != req.Name {
+	if queryResp == nil || queryResp.Info.Name != req.Name {
 		if err = syncModel(c, req, ctrl.RTransUrl, "Server", l.svcCtx.Config.IPInfo.Server, l.svcCtx.Config.Port); err != nil {
 			return handleModelError(req, "从m6同步到ydy异常", err, l.Logger, baseFields...)
 		}
@@ -52,6 +53,10 @@ func (l *CoreModelPullLogic) CoreModelPull(req *types.CoreModelPullReq) (resp *t
 		// 同步后重新查询
 		if queryResp, err = getModelInfo(c, queryURL, req); err != nil {
 			return handleModelError(req, "Server端/api/v1/info/model接口请求异常", err, l.Logger, baseFields...)
+		}
+		// 同步到客户端之前的对模型是否存在的校验
+		if queryResp == nil || queryResp.Info.Name != req.Name {
+			return handleModelError(req, "模型不存在或获取模型树出现异常", err, l.Logger, baseFields...)
 		}
 	}
 
